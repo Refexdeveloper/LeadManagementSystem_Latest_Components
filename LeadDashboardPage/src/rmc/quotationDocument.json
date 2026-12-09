@@ -1,0 +1,155 @@
+[
+  {
+    "table": [
+      [
+        "QuotationReady Mix Concrete"
+      ]
+    ]
+  },
+  {
+    "table": [
+      [
+        "OUR REFERENCE   [Quotation Ref. No.]DATE   [DD/MM/YYYY]YOUR REFERENCE   [Customer Enquiry/PO Ref.]VALIDITY   [X] days from date of issue"
+      ]
+    ]
+  },
+  {
+    "table": [
+      [
+        "TOTo,Customer: [Customer / Company Name]Address: [Customer Address]GSTIN: [Customer GSTIN]Contact: [Contact Person, Phone/Email]",
+        "SUBJECTSupply of Ready Mix Concrete for [Project Name] at [Site Location]"
+      ]
+    ]
+  },
+  "Dear Sir/Madam,",
+  "We thank you for your enquiry and are pleased to offer our rates for supply of Ready Mix Concrete to your project as detailed below, for the given quantity of [X] CUM. This quotation is made on, and is subject to, the terms and conditions stated herein.",
+  "MIX DESIGN & RATE CHART",
+  {
+    "table": [
+      [
+        "Sr No",
+        "Mix Title (Grade)",
+        "Rate Per CUM Excl. Taxes (₹)"
+      ],
+      [
+        "1",
+        "[M10]",
+        "-"
+      ],
+      [
+        "2",
+        "[M15]",
+        "-"
+      ],
+      [
+        "3",
+        "[M20]",
+        "-"
+      ],
+      [
+        "4",
+        "[M25]",
+        "-"
+      ],
+      [
+        "5",
+        "[M30]",
+        "-"
+      ]
+    ]
+  },
+  {
+    "table": [
+      [
+        "GST @ [18]% (CGST + SGST, or IGST as applicable) is extra on the above rates.TCS, if applicable under Section 206C(1H) of the Income Tax Act, is extra on the above rates.Pumping charges, where required: ₹[250] per CUM extra. A lump-sum mobilization charge of ₹[40,000] applies for pumped quantity below [30] CUM per day. Pumping rates are applicable up to [6th floor/30 m]; an additional ₹[100] per CUM applies for every [4 floors/interval] beyond this height.Rates above are based on our standard mix design as per IS 456:2000 for 'Mild' exposure condition; rates will be revised if the Customer's requirement differs."
+      ]
+    ]
+  },
+  "TERMS AND CONDITIONS",
+  "A.  Price",
+  "Prices quoted above are exclusive of GST and any other applicable statutory levies, unless stated otherwise.",
+  "Rates are based on our standard mix design as per IS 456:2000. Any change requested in mix proportions, cement content, or admixture dosage will be charged extra as per actual consumption.",
+  "Any statutory increase in duties, levies, or taxes by the Central/State Government on raw materials or on RMC, and any change in royalty on aggregate/sand, shall be charged to the Customer's account as actual.",
+  "Part-load charges apply for any quantity ordered below a full truck load of [7] CUM — an additional ₹[150–400] per CUM will be charged for the shortfall; this shall not apply to the closing/last load of an order.",
+  "The above rates are uniform for both pumping and dumping; pump/tow vehicle charges, where applicable, are billed separately as noted below the rate chart.",
+  "B.  Price Escalation",
+  "The quoted rate is based on raw material and diesel prices prevailing as on the date of this quotation. Any escalation in these costs shall be mutually discussed and, where agreed, passed through in the rate as per Mix Design consumption.",
+  "For every [1]% increase in diesel price (or every ₹[1] hike in diesel price per litre) from the prevailing price as on date, the concrete rate shall increase by ₹[6–20] per CUM, effective from the date of the hike.",
+  "Any statutory increase in levies, cess, or toll charges applicable to the supply shall be reimbursed by the Customer at actual.",
+  "This offer is valid for [7–20] days from the date of this quotation (see Section P — Validity); any change in raw material prices after this period shall be notified for a corresponding revision in rates.",
+  "C.  Payment Terms",
+  "100% advance payment by crossed cheque/RTGS/NEFT/Demand Draft in favour of \"Refex Industries Limited\", payable at Chennai — OR, where credit is extended, against an irrevocable Bank Guarantee of equivalent value from a nationalized bank, valid for [15] days credit.",
+  "Interest at [18–21]% per annum shall be charged on any payment delayed beyond the agreed due date, computed from the date the amount first becomes due and payable.",
+  "In the event of default in payment, the Company reserves the right to suspend all further deliveries until the default is made good, and to cancel any undelivered quantity under the order.",
+  "Cash payments to Company representatives are not accepted; all payments must be made through banking channels to the Company's designated account. Any cash paid to an employee is entirely at the Customer's own risk.",
+  "Where payment is made by cheque instead of RTGS/NEFT, an additional collection charge of ₹[500] per cheque shall apply.",
+  "Statutory deductions — including TDS and GST TDS/TCS under Section 206C(1H) of the Income Tax Act, as applicable — will be applied/collected on transactions; the Customer shall furnish the applicable deduction certificates promptly to enable reconciliation.",
+  "Offer of credit is entirely at the discretion of Company management and may be varied or withdrawn by the Company at any time.",
+  "D.  Delivery",
+  "The Customer shall furnish a concrete requirement schedule at least [48] hours in advance to enable smooth planning of production and dispatch; shorter-notice orders will be accommodated subject to plant and fleet availability.",
+  "The Customer shall provide safe and adequate access roads at the site for transit mixers, pumps, and related equipment, and shall be responsible for arranging any RTO/local-authority entry permissions required for trucks to reach the site.",
+  "Supply will not be made during Government-imposed traffic-restriction hours unless the Customer arranges the necessary permission to ply trucks from the plant to site during such hours; any resulting fines or penalties shall be to the Customer's account.",
+  "Standard discharge time at site is [60] minutes from arrival. Idle detention of a transit mixer beyond this shall attract a waiting/detention charge of ₹[50 per 15 minutes / 100 per hour], plus any incidental cost arising from concrete setting inside the drum where detention exceeds [3] hours.",
+  "Delivery is based on a full truck load of [6–7] CUM. Part-delivery of a load below [5] CUM shall be subject to an additional charge of ₹[150–400] per CUM.",
+  "The Company's responsibility is limited to the supply and delivery of RMC to site. Pouring, placing, compaction, and curing are the Customer's responsibility; the Company shall not be liable for any loss, damage, or injury arising once the material has reached site.",
+  "For each delivery, the Customer shall ensure an authorized representative is present at site to sign the delivery challan, confirming: (a) receipt of the delivery; (b) that the mix description and quantity stated correspond to the order; (c) authorization for any addition of water or other material to the concrete on site; and (d) the time of arrival and completion of discharge.",
+  "The Customer/authorized representative may receive an SMS notification once a transit mixer is batched from the plant for delivery to their site.",
+  "Supplies will be made on a volumetric basis as per the Company's computer-generated batching reports, which shall be final and binding for quantity measurement. Assessment by site measurement (Length × Breadth × Depth) of placed concrete is not acceptable and will not be entertained.",
+  "E.  Quality, Testing & Cube Records",
+  "The Company assures the quality of concrete supplied and will provide compressive strength test results for cubes cast, cured, and tested by its technicians as per IS 516, at a frequency per IS 4926 — typically one sample per 50 CUM of production or 50 batches, whichever is more frequent.",
+  "Cubes will ordinarily be cast and tested at the Company's plant laboratory. For supplies below [30] CUM per day, or for non-pump supplies, plant-cast and plant-tested cube results shall be final and binding on both parties.",
+  "Where cube casting at site is required (e.g., for pumped pours above [30] CUM), it shall be chargeable at ₹[2,000] per set of 6 cubes, or as mutually agreed; such cubes shall be cured and tested at the Company's laboratory, with results final for acceptance by both parties.",
+  "The Company does not accept compressive strength results from any laboratory other than its own. The Customer may witness cube casting and testing at random.",
+  "Mix designs are based on 'Mild' exposure condition as per IS 456:2000 Table 5, unless a different exposure condition is specified in writing by the Customer at the enquiry stage.",
+  "Non-attainment of the specified strength, or delayed setting, shall not by itself be grounds for rejection of concrete, since compaction, curing, formwork, and site handling — all outside the Company's control — materially affect strength gain. Disputes on in-situ strength shall be resolved by Non-Destructive Testing (NDT)/core testing through an accredited third party mutually agreed upon, whose findings shall bind both parties; the Customer shall not be entitled to a price deduction unless additional strengthening is established as necessary by such testing.",
+  "Curing, finishing, compaction, and protection of placed concrete against plastic shrinkage, drying shrinkage, and settlement cracks is entirely the Customer's responsibility, in line with IS 456:2000 Clause 13 — proper compaction to avoid honeycombing, protection of the surface from early drying, and a minimum 7-day curing period by ponding or covering with a continuously wet hessian layer. The Company is not responsible for cracks arising from inadequate curing, improper formwork, or site handling.",
+  "The Company's liability for any breach relating to quality is limited to repair/replacement of the concrete in question and shall in no case exceed the purchase price of the product supplied under the relevant delivery; the Company shall not be liable for indirect, incidental, or consequential loss.",
+  "F.  Quantity Verification & Measurement",
+  "Quantity can be verified only by a yield test conducted at the Company's plant. The Customer is requested to witness this test one day prior to, or on the day of, supply.",
+  "Billing shall be based on the quantity supplied per the daily accepted and signed delivery challan, and not on site/structural measurement.",
+  "Any quantity discrepancy must be raised in writing within [24 hours / 2 days] of delivery; no claim will be entertained thereafter, and no deduction will be accepted for quantity shortage without a witnessed yield test at the plant.",
+  "G.  Safety",
+  "It is Company policy not to undertake any work considered unsafe. The Customer shall ensure standard safety conditions at the site, failing which the Company reserves the right to suspend delivery/pumping until conditions are corrected.",
+  "No person other than an authorized Company representative should come within one metre of an operating pump, pipeline, or a stationary transit mixer, given the risk from moving parts, pressure, and hydraulic components; the Customer shall ensure this is communicated to all persons at site in advance of a pour.",
+  "The Customer shall indemnify the Company against any mishap arising from inadequately designed or erected formwork/false work at site.",
+  "H.  Ownership & Risk",
+  "Ownership of the concrete passes to the Customer upon its discharge from the transit mixer at the Customer's site, or from the Company's pump/plant into a container provided by the Customer, whichever occurs first.",
+  "I.  Delivery Failures, Cancellation & Perishability",
+  "Concrete is a perishable item. Any unutilized concrete remaining after a transit mixer has left the Customer's premises, or arising from an order cancelled after dispatch, shall be chargeable to the Customer along with any resulting disposal cost.",
+  "Where a delivery is delayed, aborted, or fails due to a cause attributable to the Company (e.g., vehicle breakdown, plant delay), the Company shall bear the resulting cost and shall use reasonable endeavours to reschedule the delivery promptly.",
+  "Where a delivery fails or is delayed for reasons attributable to the Customer (e.g., site not ready, access denied, requirement cancelled after dispatch), the resulting cost — including any part-load, detention, and disposal cost of perished concrete — shall be to the Customer's account.",
+  "If a load is returned to the plant without any fault of the Company, the Customer shall be liable for the returned product and any resulting disposal cost.",
+  "J.  Non-Disclosure & Intellectual Property",
+  "The Customer shall not disclose to any third party the mix proportions, properties of concrete, or prices at which supplies are made under this quotation. The Company retains proprietary and intellectual property rights in its mix designs and reserves the right to modify mix constituents to account for natural variation or raw-material availability, provided such modification does not affect concrete performance.",
+  "K.  Credit, Suspension & Cancellation",
+  "Any credit facility extended to the Customer may be varied or withdrawn by the Company at its sole discretion at any time.",
+  "If the Customer defaults on any payment due, the Company may suspend further deliveries and cancel any undelivered quantity under the order without further notice, in addition to its other rights under Section C (Payment Terms).",
+  "L.  Breach, Liability & Claims",
+  "If either party fails to perform its obligations under this quotation (\"Defaulting Party\"), the other party (\"Non-Defaulting Party\") may claim damages directly suffered on account of such breach and/or terminate the quotation/order.",
+  "A claim relating to alleged breach or non-conformance of concrete must be made in writing within [7–40] days of delivery, stating the reason for the claim and the precise condition in which the product was kept at site; a claim relating to delivered quantity not corresponding to the delivery challan must be raised within [7] days of delivery, and no claim based on Length × Breadth × Depth measurement shall be entertained.",
+  "The Company's total liability in respect of any claim shall not exceed the purchase price of the concrete supplied under the relevant delivery, and shall in no case extend to indirect, special, incidental, or consequential loss.",
+  "M.  Force Majeure",
+  "Neither party shall be liable for delay or failure to perform its obligations where such delay or failure arises from a contingency beyond its reasonable control, including but not limited to acts of God, fire, flood, earthquake, explosion, theft or burglary, strikes, lockouts or labour disputes, war, terrorism, riots or civil disturbance, government action or change in law, power/telecom/infrastructure failure, epidemic, or shortage of raw materials.",
+  "The affected party shall notify the other in writing within [15] days of the occurrence of such event, describing its nature in reasonable detail, and shall continue to perform any unaffected obligations. Performance shall resume once the event ceases to prevent, restrict, or interfere with performance.",
+  "N.  Governing Law, Jurisdiction & Arbitration",
+  "This quotation and any resulting order/contract shall be governed by the laws of India.",
+  "Any dispute arising out of this quotation which cannot be resolved through mutual discussion shall be referred to a sole arbitrator appointed by the Company, in accordance with the Arbitration and Conciliation Act, 1996. Arbitration proceedings shall be conducted in English, and the arbitrator's decision shall be final and binding on both parties.",
+  "Courts at Chennai shall have exclusive jurisdiction over all matters arising out of or relating to this quotation.",
+  "O.  General",
+  "This quotation, once accepted by issuance of a purchase order, together with these terms and conditions, forms the entire agreement between the parties for this supply and supersedes any other terms sought to be introduced by the Customer, whether before or after the date of this quotation.",
+  "Purchase orders should be issued in the name of \"Refex Industries Limited\" and sent to [contact/email].",
+  "These terms and conditions are final; any request by the Customer to waive a condition shall not be entertained unless agreed in writing by an authorized signatory of the Company.",
+  "The Company contracts as supplier only and shall not be bound by, nor imputed with knowledge of, any contract between the Customer and any other party.",
+  "P.  Validity",
+  "This quotation is valid for [7–20] days from the date of issue stated above. Rates are subject to revision on expiry of this validity period, or on the occurrence of any event covered under Section B (Price Escalation).",
+  "We trust the above meets your requirements and look forward to a long-term business relationship. Please feel free to reach out for any clarification.",
+  "Yours faithfully,",
+  "For Refex Industries Limited",
+  {
+    "table": [
+      [
+        "Authorized Signatory[Name][Designation][Contact Number]"
+      ]
+    ]
+  }
+]

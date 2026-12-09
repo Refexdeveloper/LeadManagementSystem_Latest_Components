@@ -1,0 +1,505 @@
+/* Deepika expense + finance dashboards — page chrome, type, cards, hover and click.
+   KPI card anatomy lives in vms/tfx-kpi.css (same system as Finance-dashboard-deepika). */
+
+:root {
+  --bg-base: #f3f8fb;
+  --text-main: #0e1726;
+  --text-muted: #6b7684;
+  --brand-teal: #0f6b7a;
+  --brand-teal-2: #17a2b4;
+  --ink: #0f1b2d;
+  --ink-2: #3a4656;
+}
+
+body {
+  font-family: Inter, 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--text-main);
+  background: var(--bg-base);
+}
+
+.lead-pt .text-\[\#1E88E5\],
+.lead-pt .text-\[\#2B5AED\],
+.lead-pt .text-\[\#1565C0\] {
+  color: #0f6b7a !important;
+}
+.lead-pt .bg-\[\#1E88E5\],
+.lead-pt .bg-\[\#2B5AED\],
+.lead-pt .bg-\[\#1565C0\] {
+  background-color: #0f6b7a !important;
+}
+.lead-pt .border-\[\#1E88E5\] {
+  border-color: #17a2b4 !important;
+}
+.lead-pt .border-blue-200 {
+  border-color: #a9dbe2 !important;
+}
+.lead-pt .text-\[\#1d5f8f\],
+.lead-pt .text-\[\#2878B2\] {
+  color: #0f6b7a !important;
+}
+.lead-pt .hover\:border-\[\#2878B2\]:hover {
+  border-color: #17a2b4 !important;
+}
+.lead-pt .ring-\[\#1E88E5\],
+.lead-pt .ring-\[\#1E88E5\]\/20,
+.lead-pt .ring-\[\#1E88E5\]\/35,
+.lead-pt .focus\:ring-blue-200:focus {
+  --tw-ring-color: rgba(23, 162, 180, 0.35) !important;
+}
+
+.lead-pt,
+.tasks-fx {
+  --tfx-ink: #0f1b2d;
+  --tfx-ink-2: #3a4656;
+  --tfx-muted: #6b7684;
+  --tfx-teal: #0f6b7a;
+  position: relative;
+  isolation: isolate;
+  font-family: Inter, 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: #0e1726;
+  background-color: #f3f8fb;
+  background-image: none;
+}
+
+/* Leads-tracking hero: person card, pipeline, chart, pin, and closed check
+   sit on the same pale wave field. Full width, faded into the page. */
+.lead-pt::before,
+.tasks-fx::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 0;
+  height: 360px;
+  pointer-events: none;
+  background-image: url('./assets/leads-hero.jpg');
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: cover;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 48%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 48%, transparent 100%);
+}
+.lead-pt::after,
+.tasks-fx::after {
+  content: none;
+}
+.lead-pt > *,
+.tasks-fx > * {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 767px) {
+  .lead-pt::before,
+  .tasks-fx::before {
+    height: 240px;
+    background-position: 72% top;
+  }
+}
+
+/* Greeting sits on the page pattern — no card around it */
+.lead-hero {
+  position: relative;
+  overflow: visible;
+  margin: 0 0 4px;
+  padding: 6px 2px 2px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.lead-hero::before {
+  content: none;
+}
+.lead-hero > * {
+  position: relative;
+  z-index: 1;
+}
+.lead-hero .font-semibold.tracking-tight {
+  font-family: Inter, 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.5px !important;
+  color: #0e1726 !important;
+  line-height: 1.15 !important;
+}
+.lead-hero .text-\[\#64748B\],
+.lead-hero .text-gray-600 {
+  color: #3a4656 !important;
+  font-size: 14.5px !important;
+  font-weight: 500;
+}
+.lead-hero .h-10.w-10,
+.lead-hero [class*="rounded-xl"][class*="bg-"] {
+  border-radius: 14px;
+}
+.lead-hero input,
+.lead-hero select,
+.lead-hero a.h-9,
+.lead-hero button.h-9 {
+  border-color: #e3eaef !important;
+  border-radius: 12px !important;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 8px 22px -16px rgba(16, 80, 110, 0.55);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+.lead-hero input:hover,
+.lead-hero select:hover,
+.lead-hero a.h-9:hover,
+.lead-hero button.h-9:hover {
+  border-color: #a9dbe2 !important;
+  transform: translateY(-1px);
+}
+.lead-hero input:focus,
+.lead-hero select:focus {
+  border-color: #5cc3cf !important;
+  box-shadow: 0 0 0 4px rgba(19, 122, 138, 0.12) !important;
+  outline: none;
+}
+
+.tfx-kpi {
+  font-family: Inter, 'Plus Jakarta Sans', system-ui, sans-serif;
+  /* clip, not hidden: the decorative blob must not turn the card into a sideways scroller */
+  overflow: clip;
+}
+
+/* Remix icons inside finance KPI tiles */
+.tfx-kpi-icon i {
+  position: relative;
+  z-index: 1;
+  font-size: 22px;
+  line-height: 1;
+}
+.tfx-kpis-row .tfx-kpi-icon i {
+  font-size: 20px;
+}
+.tfx-kpi:active:not(.is-static) {
+  filter: brightness(0.98);
+}
+
+/* Insight / secondary cards that still use .kpi-card */
+.lead-pt .kpi-card:not(.tfx-kpi) {
+  background: #fff !important;
+  border-radius: 18px !important;
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  box-shadow: 0 10px 30px rgba(20, 90, 120, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s, border-color 0.3s !important;
+}
+.lead-pt .kpi-card:not(.tfx-kpi):hover {
+  transform: translateY(-6px) scale(1) !important;
+  box-shadow: 0 22px 40px -12px rgba(15, 107, 122, 0.28), 0 6px 16px rgba(20, 90, 120, 0.08) !important;
+}
+.lead-pt .kpi-card:not(.tfx-kpi):active {
+  transform: translateY(-2px) scale(0.985) !important;
+}
+
+/* Section panels — flowing accent like the finance records panel */
+.lead-panel {
+  position: relative;
+}
+.lead-panel::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 22px;
+  right: 22px;
+  height: 2px;
+  border-radius: 0 0 3px 3px;
+  background: linear-gradient(90deg, #17a2b4, #5fe0e6, #34d9a0, #f39a1f, #17a2b4);
+  background-size: 300% 100%;
+  animation: dk-flow 8s linear infinite;
+  pointer-events: none;
+}
+@keyframes dk-flow {
+  to { background-position: 300% 0; }
+}
+
+.lead-pt table {
+  font-family: Inter, 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+.lead-pt thead th {
+  color: #1b2533 !important;
+  font-size: 11px !important;
+  font-weight: 750 !important;
+  letter-spacing: 0.045em;
+  background: #edf3f6;
+  border-bottom: 1px solid #b7c9d2 !important;
+}
+.lead-pt thead th i {
+  color: #3a4656 !important;
+  opacity: 1 !important;
+  font-size: 15px;
+}
+.lead-pt thead th i.lead-sort-icon {
+  font-size: 11px !important;
+  line-height: 1 !important;
+}
+.lead-pt thead th i.text-\[\#0f6b7a\],
+.lead-pt thead th i.text-\[\#0b5361\] {
+  color: #0b5361 !important;
+}
+.lead-pt tbody td {
+  color: #1b2533;
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid #d7e4ea;
+}
+.lead-pt tbody tr:last-child td {
+  border-bottom: none;
+}
+/* Latest Leads: header strip framed top and bottom; row lines match Leads Management */
+.lead-pt .latest-leads-table {
+  border-collapse: collapse;
+}
+.lead-pt .latest-leads-table thead th {
+  border-top: 1px solid #b7c9d2 !important;
+  border-bottom: 1px solid #b7c9d2 !important;
+}
+.lead-pt .latest-leads-table tbody tr {
+  border-bottom: none;
+}
+.lead-pt .latest-leads-table tbody td {
+  border-bottom: 1px solid #d7e4ea !important;
+}
+/* Detail rows must not paint a second separator under each lead. */
+.lead-pt .latest-leads-table tbody td[colspan] {
+  border: 0 !important;
+  padding: 0 !important;
+}
+.lead-pt .latest-leads-table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+.lead-pt .border-t.border-slate-100,
+.lead-pt .lead-table-foot {
+  border-top: 1px solid #b7c9d2 !important;
+  background: #f4f8fa !important;
+}
+.lead-pt .lead-table-shell,
+.lead-pt .lead-panel.overflow-hidden {
+  border-color: #c5d5de !important;
+  box-shadow: 0 0 0 1px #c5d5de, 0 14px 40px -18px rgba(13, 95, 110, 0.22) !important;
+  background-clip: padding-box;
+}
+.lead-pt tbody tr {
+  transition: background 0.22s ease, box-shadow 0.28s ease;
+}
+.lead-pt tbody tr:hover {
+  background: linear-gradient(100deg, color-mix(in srgb, #17a2b4 9%, #fff), #fbfeff 55%, #fff);
+}
+
+.lead-pt button:not(.tfx-kpi):not(:disabled) {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.lead-pt button:not(.tfx-kpi):not(:disabled):hover i {
+  transform: translateY(-1px) scale(1.08);
+}
+.lead-pt button:not(.tfx-kpi):active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.lead-pt input:focus,
+.lead-pt select:focus,
+.lead-pt textarea:focus {
+  border-color: #5cc3cf !important;
+  box-shadow: 0 0 0 4px rgba(19, 122, 138, 0.12);
+  outline: none;
+}
+
+@media (max-width: 991px) {
+  .lead-hero .font-semibold.tracking-tight {
+    font-size: 20px !important;
+  }
+  .lead-pt .kpi-card:not(.tfx-kpi):hover {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 991px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tfx-kpi:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 22px 40px -12px var(--glow), 0 6px 16px rgba(20, 90, 120, 0.08);
+  }
+}
+
+/* Tabs, New item, pagination, and other controls that still fade into indigo */
+.lead-pt .bg-\[\#EEF4FF\]\/50 {
+  background-color: rgba(214, 243, 251, 0.72) !important;
+}
+.lead-pt .from-brand-blue.to-indigo-600 {
+  background-image: linear-gradient(to bottom right, #0f6b7a, #17a2b4) !important;
+}
+.lead-pt .shadow-indigo-500\/25 {
+  --tw-shadow-color: rgb(15 107 122 / 0.32) !important;
+}
+.lead-pt .shadow-\[inset_4px_0_0_\#1E88E5\] {
+  box-shadow: inset 4px 0 0 #0f6b7a !important;
+}
+.lead-pt .shadow-\[0_0_0_4px_rgba\(30\,136\,229\,0\.14\)\] {
+  box-shadow: 0 0 0 4px rgba(23, 162, 180, 0.16) !important;
+}
+
+/* Accordion fields, status chips, and the workflow tracker */
+.lead-pt .bg-blue-50,
+.lead-pt .bg-blue-50\/50,
+.lead-pt .bg-blue-50\/80,
+.lead-pt .hover\:bg-blue-50:hover,
+.lead-pt .bg-indigo-50,
+.lead-pt .bg-indigo-50\/80 {
+  background-color: #e7f6f8 !important;
+}
+.lead-pt .bg-blue-100,
+.lead-pt .hover\:bg-blue-100:hover,
+.lead-pt .bg-indigo-100 {
+  background-color: #d3eef3 !important;
+}
+.lead-pt .bg-blue-500,
+.lead-pt .bg-blue-400,
+.lead-pt .bg-indigo-500 {
+  background-color: #17a2b4 !important;
+}
+.lead-pt .bg-blue-600,
+.lead-pt .bg-blue-700,
+.lead-pt .hover\:bg-blue-600:hover,
+.lead-pt .hover\:bg-blue-700:hover,
+.lead-pt .bg-indigo-600,
+.lead-pt .hover\:bg-indigo-700:hover {
+  background-color: #0f6b7a !important;
+}
+.lead-pt .text-blue-600,
+.lead-pt .text-blue-700,
+.lead-pt .text-blue-800,
+.lead-pt .text-blue-900,
+.lead-pt .text-indigo-600,
+.lead-pt .text-indigo-700,
+.lead-pt .text-indigo-800,
+.lead-pt .hover\:text-blue-700:hover,
+.lead-pt .hover\:text-blue-800:hover {
+  color: #0f6b7a !important;
+}
+.lead-pt .border-blue-100,
+.lead-pt .border-blue-200,
+.lead-pt .border-blue-200\/50,
+.lead-pt .border-blue-200\/60,
+.lead-pt .border-blue-200\/70,
+.lead-pt .border-blue-200\/80,
+.lead-pt .border-blue-200\/90,
+.lead-pt .border-blue-300,
+.lead-pt .border-indigo-200,
+.lead-pt .border-indigo-100 {
+  border-color: #a9dbe2 !important;
+}
+.lead-pt .border-blue-500,
+.lead-pt .border-blue-600,
+.lead-pt .border-indigo-500 {
+  border-color: #17a2b4 !important;
+}
+.lead-pt .ring-blue-200,
+.lead-pt .ring-blue-200\/60,
+.lead-pt .ring-blue-200\/70,
+.lead-pt .ring-blue-200\/80,
+.lead-pt .ring-blue-500,
+.lead-pt .ring-indigo-200,
+.lead-pt .ring-2.ring-blue-500 {
+  --tw-ring-color: rgba(23, 162, 180, 0.45) !important;
+}
+.lead-pt .from-blue-50,
+.lead-pt .from-blue-50\/80,
+.lead-pt .from-blue-100,
+.lead-pt .from-sky-100,
+.lead-pt .from-indigo-50,
+.lead-pt .from-indigo-50\/80 {
+  --tw-gradient-from: #e7f6f8 var(--tw-gradient-from-position) !important;
+  --tw-gradient-to: rgb(231 246 248 / 0) var(--tw-gradient-to-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+}
+.lead-pt .to-blue-50,
+.lead-pt .to-blue-100,
+.lead-pt .to-indigo-50,
+.lead-pt .to-indigo-50\/80,
+.lead-pt .to-blue-50\/55 {
+  --tw-gradient-to: #f3fbfd var(--tw-gradient-to-position) !important;
+}
+
+@keyframes lead-view-swap {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.lead-view-swap {
+  animation: lead-view-swap 0.5175s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Same ease as the tab pill: accordions, menus, sheets. */
+.lead-pt .transition-transform {
+  transition-duration: 0.5s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lead-reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.588s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lead-reveal.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.lead-reveal-clip {
+  overflow: hidden;
+  min-height: 0;
+}
+.lead-reveal-clip > * {
+  transform: translateY(-8px);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lead-reveal.is-open .lead-reveal-clip > * {
+  transform: none;
+}
+.lead-pop,
+.lead-sheet {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.98);
+  transform-origin: top center;
+  transition:
+    opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lead-sheet {
+  transform: translateY(18px);
+  transform-origin: bottom center;
+}
+.lead-pop.is-open,
+.lead-sheet.is-open {
+  opacity: 1;
+  transform: none;
+}
+.lead-backdrop {
+  opacity: 0;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lead-backdrop.is-open {
+  opacity: 1;
+}
+.lead-pop:not(.is-open),
+.lead-sheet:not(.is-open),
+.lead-backdrop:not(.is-open) {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lead-panel::before,
+  .lead-hero input,
+  .lead-hero select,
+  .lead-view-swap,
+  .lead-chip-pill,
+  .lead-reveal,
+  .lead-reveal-clip > *,
+  .lead-pop,
+  .lead-sheet,
+  .lead-backdrop,
+  .lead-pt .transition-transform {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs & Kissflow upload zips
+dist/
+**/dist/
+build/
+**/build/
+Build*/
+**/Build*/
+*.zip
+
+# Vite / bundler caches
+.vite/
+**/.vite/
+.cache/
+**/.cache/
+
+# Local env & secrets (never commit)
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test / temp / local dumps
+coverage/
+tmp/
+temp/
+*.local
+*.tmp
+kf_detail_*.json
+*-progress.json
+
+# Mail proxy runtime
+RMCQuote/mail-proxy/.env
+RMCQuote/mail-proxy/uploads/
